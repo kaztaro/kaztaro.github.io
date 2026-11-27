@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaz Hirohashi Apps</title>
+<style>
+/* VOICE: calm, plain, trustworthy legal memo
+   IDEA: a neatly set notice sheet, like a page in a well-made app manual
+   PICTURE: the app icon mark beside the title, nothing more
+   COLOUR and TYPE: white sheet, near-black ink, crimson #A8323A and Doudou yellow #F2CF2C as small marks; Noto Sans JP
+   LAYOUT: one readable column, language links at top, Japanese then English */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141518);--ink:light-dark(#1d1d1f,#ececec);--mute:light-dark(#5f6368,#a6a8ad);--line:light-dark(#e6e6e9,#2c2e33);--red:#A8323A;--yel:#F2CF2C;--note:light-dark(#fff7d6,#3a3214)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP","Hiragino Sans","Helvetica Neue",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 80px}
+header{display:flex;gap:18px;align-items:center;margin-bottom:12px}
+.mark{flex:none;width:64px;height:64px;border-radius:15px;overflow:hidden}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0;text-wrap:balance}
+.sub{color:var(--mute);margin:2px 0 0;font-size:14px}
+nav{display:flex;gap:10px;margin:22px 0 8px;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px}
+nav a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+section{padding-top:28px;border-top:1px solid var(--line);margin-top:28px}
+h2{font-size:22px;margin:0 0 6px}
+h3{font-size:17px;margin:26px 0 4px}
+p,li{margin:6px 0}
+ul{padding-inline-start:1.3em}
+.summary{background:var(--note);border-radius:12px;padding:14px 18px;margin:14px 0 6px}
+.summary strong{display:block;margin-bottom:2px}
+.meta{color:var(--mute);font-size:14px}
+.fill{background:var(--note);border-radius:4px;padding:0 4px}
+dl{margin:8px 0}dt{font-weight:600;margin-top:16px}dd{margin:4px 0 0}
+.mail{display:inline-block;margin-top:6px;font-size:18px;font-weight:600}
+a{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Kaz Hirohashi</h1>
+  <p class="sub">iPad / iPhone アプリ ／ Apps</p>
+  <section>
+    <header>
+      <a href="doudou/" aria-label="Doudou"><svg class="mark" viewBox="0 0 130 130" aria-hidden="true"><rect width="130" height="130" fill="#A8323A"/><text x="65" y="52" text-anchor="middle" font-size="47" fill="#fff" font-family="serif">字</text><g transform="translate(65,185) scale(1.3)"><path d="M6 -66 C7 -71 8 -74 9 -77" stroke="#F2CF2C" stroke-width="10" stroke-linecap="round" fill="none"/><g fill="#F2CF2C"><circle cx="6" cy="-82" r="7"/><circle cx="15" cy="-83" r="7.5"/><circle cx="10" cy="-89" r="7"/><ellipse cx="0" cy="-26" rx="40" ry="44"/></g><circle cx="-7" cy="-60" r="3.6" fill="#2A2418"/><circle cx="9" cy="-60" r="3.6" fill="#2A2418"/></g></svg></a>
+      <div>
+        <h2><a href="doudou/" style="color:inherit">Doudou</a></h2>
+        <p class="sub">中国語の手書き練習（iPad） ／ Chinese Handwriting for iPad</p>
+      </div>
+    </header>
+    <nav><a href="doudou/">サポート / Support</a><a href="doudou/privacy.html">プライバシーポリシー / Privacy</a></nav>
+  </section>
+  <section>
+    <h3>お問い合わせ / Contact</h3>
+    <p><a class="mail" href="mailto:kazhirohashi.apps@gmail.com">kazhirohashi.apps@gmail.com</a></p>
+  </section>
+</div>
+</body>
+</html>
