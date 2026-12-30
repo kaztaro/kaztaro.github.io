@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doudou（Android）プライバシーポリシー</title>
+<style>
+/* VOICE: calm, plain, trustworthy legal memo
+   IDEA: a neatly set notice sheet, like a page in a well-made app manual
+   PICTURE: the app icon mark beside the title, nothing more
+   COLOUR and TYPE: white sheet, near-black ink, crimson #A8323A and Doudou yellow #F2CF2C as small marks; Noto Sans JP
+   LAYOUT: one readable column, language links at top, Japanese then English */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141518);--ink:light-dark(#1d1d1f,#ececec);--mute:light-dark(#5f6368,#a6a8ad);--line:light-dark(#e6e6e9,#2c2e33);--red:#A8323A;--yel:#F2CF2C;--note:light-dark(#fff7d6,#3a3214)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP","Hiragino Sans","Helvetica Neue",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 80px}
+header{display:flex;gap:18px;align-items:center;margin-bottom:12px}
+.mark{flex:none;width:64px;height:64px;border-radius:15px;overflow:hidden}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0;text-wrap:balance}
+.sub{color:var(--mute);margin:2px 0 0;font-size:14px}
+nav{display:flex;gap:10px;margin:22px 0 8px;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px}
+nav a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+section{padding-top:28px;border-top:1px solid var(--line);margin-top:28px}
+h2{font-size:22px;margin:0 0 6px}
+h3{font-size:17px;margin:26px 0 4px}
+p,li{margin:6px 0}
+ul{padding-inline-start:1.3em}
+.summary{background:var(--note);border-radius:12px;padding:14px 18px;margin:14px 0 6px}
+.summary strong{display:block;margin-bottom:2px}
+.meta{color:var(--mute);font-size:14px}
+.fill{background:var(--note);border-radius:4px;padding:0 4px}
+a{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <svg class="mark" viewBox="0 0 130 130" aria-hidden="true"><rect width="130" height="130" fill="#A8323A"/><text x="65" y="52" text-anchor="middle" font-size="47" fill="#fff" font-family="serif">字</text><g transform="translate(65,185) scale(1.3)"><path d="M6 -66 C7 -71 8 -74 9 -77" stroke="#F2CF2C" stroke-width="10" stroke-linecap="round" fill="none"/><g fill="#F2CF2C"><circle cx="6" cy="-82" r="7"/><circle cx="15" cy="-83" r="7.5"/><circle cx="10" cy="-89" r="7"/><ellipse cx="0" cy="-26" rx="40" ry="44"/></g><circle cx="-7" cy="-60" r="3.6" fill="#2A2418"/><circle cx="9" cy="-60" r="3.6" fill="#2A2418"/></g></svg>
+  <div>
+    <h1>プライバシーポリシー</h1>
+    <p class="sub">Doudou — 中国語の手書き練習（Android）</p>
+  </div>
+</header>
+<nav aria-label="言語 / Language"><a href="#ja">日本語</a><a href="#en">English</a><a href="./privacy.html">iPad版 / iPad</a><a href="./">サポート / Support</a></nav>
+
+<section id="ja">
+  <h2>日本語</h2>
+  <p class="meta">制定日：2026年12月30日（Android版）</p>
+  <div class="summary"><strong>かんたんに言うと</strong>学習の記録は、あなたのスマホやタブレットの中だけに保存され、開発者には送られません。ただし、無料版では広告を表示するため、広告の会社（Google）が端末の情報などを使います。プレミアム（有料）にすると広告は表示されません。</div>
+
+  <h3>1. 運営者</h3>
+  <p>本アプリ「Doudou」のAndroid版（以下「本アプリ」）は、Kaz Hirohashi（個人）が提供しています。iPad版については<a href="./privacy.html">iPad版のプライバシーポリシー</a>をご覧ください。</p>
+
+  <h3>2. 開発者が集めない情報</h3>
+  <p>開発者は、次のような情報を集めたり受け取ったりしません。</p>
+  <ul>
+    <li>名前、メールアドレス、電話番号などの個人情報（アカウント登録はありません）</li>
+    <li>連絡先、写真、マイクやカメラの情報</li>
+    <li>手書きした文字や学習の記録</li>
+  </ul>
+  <p>開発者自身はアクセス解析ツールを使っていません。</p>
+
+  <h3>3. 端末の中だけに保存される情報</h3>
+  <p>本アプリを使うと、次の情報があなたの端末の中に保存されます。本アプリの機能のためだけに使われ、開発者に送られることはありません。</p>
+  <ul>
+    <li>解いた問題、正解・不正解、採点の点数などの学習記録</li>
+    <li>復習フォルダと保存リストの内容</li>
+    <li>漢字ドリル（タブレット）で書いた文字（「筆歴」で見返すため）</li>
+    <li>設定（ペン、音、テーマの色、簡体字／繁體字、練習のお知らせの時刻など）</li>
+  </ul>
+  <p>問題で手書きした文字は、その場で採点に使うだけです。漢字ドリルで書いた文字は、端末の中に残ります。どちらも外部には送りません。読み上げには端末に入っている音声機能を使います。「練習のお知らせ」は端末の中だけで作る通知で、どこにも情報を送りません。</p>
+  <p>Androidの「バックアップ」がオンになっている場合、これらの情報は、Androidのしくみによってあなた自身のGoogleアカウントにバックアップされることがあります（開発者は見ることができません）。これらの情報は、設定の「学習記録と復習フォルダをすべて消す」か、本アプリを削除することで消せます。</p>
+
+  <h3>4. 広告について（無料版）</h3>
+  <p>無料版では、Googleの広告サービス「AdMob」を使って広告を表示します。広告を表示するために、Googleが次のような情報を集めて使うことがあります。</p>
+  <ul>
+    <li>広告ID（Androidの広告用の識別子）などの端末の識別子</li>
+    <li>IPアドレスと、そこからわかるおおよその地域</li>
+    <li>端末の種類、OSのバージョン、言語などの情報</li>
+    <li>広告が表示されたか・押されたかなどの情報、アプリの不具合の情報</li>
+  </ul>
+  <p>これらの情報の扱いは、Googleのプライバシーポリシーにしたがいます。詳しくは「<a href="https://policies.google.com/technologies/partner-sites">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」と「<a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>」をご覧ください。</p>
+  <p>ヨーロッパ（EEA）、イギリス、スイスなどでは、はじめに広告のための個人データの使い方について同意をおうかがいします。選んだ内容は、本アプリの設定の「広告のプライバシー設定」からいつでも変えられます。また、端末の「設定」→「プライバシー」→「広告」から、広告IDを削除したり、パーソナライズ広告をやめたりできます。</p>
+  <p>プレミアム（有料）にすると、広告は表示されず、広告のための情報も使われません。</p>
+
+  <h3>5. アプリ内課金について</h3>
+  <p>プレミアム（月額・年額）の購入は、すべてGoogle Playを通じて行われます。お支払いの情報は開発者には届きません。開発者がGoogleから受け取るのは、購入の確認と、個人を特定できない売上の集計だけです。定期購入の確認や解約は、Google Playの「お支払いと定期購入」→「定期購入」から行えます。</p>
+
+  <h3>6. 第三者への提供</h3>
+  <p>開発者は、あなたの個人情報を第三者に提供しません。広告の表示のためにGoogleが集める情報については、上の「4. 広告について」をご覧ください。</p>
+
+  <h3>7. お子さまの利用</h3>
+  <p>本アプリは、13歳未満のお子さまを主な対象としたものではありません。</p>
+
+  <h3>8. このポリシーの変更</h3>
+  <p>内容を変えるときは、このページで新しい内容と日付をお知らせします。</p>
+
+  <h3>9. お問い合わせ</h3>
+  <p>本アプリやこのポリシーについてのご質問は、次のメールアドレスまでお願いします。<br><a href="mailto:kazhirohashi.apps@gmail.com">kazhirohashi.apps@gmail.com</a></p>
+</section>
+
+<section id="en" lang="en">
+  <h2>English</h2>
+  <p class="meta">Effective date: December 30, 2026 (Android)</p>
+  <div class="summary"><strong>In short</strong>Your study records are stored only on your phone or tablet and are never sent to the developer. The free version shows ads, so the ad provider (Google) uses some information about your device. With Premium (paid), no ads are shown.</div>
+
+  <h3>1. Who we are</h3>
+  <p>The Android version of the app “Doudou” (the “App”) is provided by Kaz Hirohashi, an individual developer. For the iPad version, see the <a href="./privacy.html">iPad privacy policy</a>.</p>
+
+  <h3>2. Information the developer does not collect</h3>
+  <p>The developer does not collect or receive any of the following:</p>
+  <ul>
+    <li>Personal information such as your name, email address or phone number (there are no accounts)</li>
+    <li>Contacts, photos, or microphone and camera data</li>
+    <li>Your handwriting or your study records</li>
+  </ul>
+  <p>The developer does not use any analytics tools.</p>
+
+  <h3>3. Information stored only on your device</h3>
+  <p>When you use the App, the following is saved on your device. It is used only for the App’s features and is never sent to the developer.</p>
+  <ul>
+    <li>Study records such as answered questions, results and scores</li>
+    <li>Your Review folder and Saved list</li>
+    <li>What you write in Character Drill on tablets (so you can look back at it later)</li>
+    <li>Settings (pen, sound, theme color, Simplified / Traditional, practice reminder time, and so on)</li>
+  </ul>
+  <p>What you write to answer questions is used only to grade it on the spot. What you write in Character Drill is kept on your device. Neither is sent anywhere. Read-aloud uses the voices built into your device. Practice reminders are created on your device and send no information anywhere.</p>
+  <p>If Android backup is turned on, Android may back up this information to your own Google account (the developer cannot see it). You can delete this information with “Erase All Records and Review Questions” in Settings, or by deleting the App.</p>
+
+  <h3>4. Advertising (free version)</h3>
+  <p>The free version shows ads using Google’s advertising service, AdMob. To show ads, Google may collect and use information such as:</p>
+  <ul>
+    <li>Device identifiers such as the Android advertising ID</li>
+    <li>Your IP address and the approximate location derived from it</li>
+    <li>Device type, operating system version, language and similar information</li>
+    <li>Information about ads shown and tapped, and crash information</li>
+  </ul>
+  <p>This information is handled under Google’s privacy policy. See “<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>” and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>In the European Economic Area, the UK, Switzerland and similar regions, the App first asks for your consent to the use of personal data for ads. You can change your choice at any time with “Ad Privacy Settings” in the App’s Settings. You can also delete your advertising ID or opt out of personalized ads in your device’s Settings → Privacy → Ads.</p>
+  <p>With Premium (paid), no ads are shown and no information is used for ads.</p>
+
+  <h3>5. In-app purchases</h3>
+  <p>Premium (monthly and yearly) is purchased through Google Play. Your payment details are never shared with the developer, who receives only purchase confirmations and aggregated sales reports from Google that do not identify you. You can view or cancel subscriptions in Google Play → Payments &amp; subscriptions → Subscriptions.</p>
+
+  <h3>6. Sharing with third parties</h3>
+  <p>The developer does not share your personal information with third parties. For information Google collects to show ads, see “4. Advertising” above.</p>
+
+  <h3>7. Children</h3>
+  <p>The App is not primarily directed to children under 13.</p>
+
+  <h3>8. Changes to this policy</h3>
+  <p>If this policy changes, the new version and its date will be posted on this page.</p>
+
+  <h3>9. Contact</h3>
+  <p>For questions about the App or this policy, please email:<br><a href="mailto:kazhirohashi.apps@gmail.com">kazhirohashi.apps@gmail.com</a></p>
+</section>
+</div>
+</body>
+</html>
