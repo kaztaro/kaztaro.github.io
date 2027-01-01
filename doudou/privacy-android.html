@@ -47,8 +47,8 @@ a{color:var(--red)}
 
 <section id="ja">
   <h2>日本語</h2>
-  <p class="meta">制定日：2026年12月30日（Android版）</p>
-  <div class="summary"><strong>かんたんに言うと</strong>学習の記録は、あなたのスマホやタブレットの中だけに保存され、開発者には送られません。ただし、無料版では広告を表示するため、広告の会社（Google）が端末の情報などを使います。プレミアム（有料）にすると広告は表示されません。</div>
+  <p class="meta">制定日：2026年12月30日（Android版）／改定日：2027年1月1日</p>
+  <div class="summary"><strong>かんたんに言うと</strong>学習の記録は、あなたのスマホやタブレットの中に保存され、開発者には送られません。「同期」をオンにしたときだけ、あなた自身のGoogleドライブにも保存されます（開発者は見ることができません）。無料版では広告を表示するため、広告の会社（Google）が端末の情報などを使います。プレミアム（有料）にすると広告は表示されません。</div>
 
   <h3>1. 運営者</h3>
   <p>本アプリ「Doudou」のAndroid版（以下「本アプリ」）は、Kaz Hirohashi（個人）が提供しています。iPad版については<a href="./privacy.html">iPad版のプライバシーポリシー</a>をご覧ください。</p>
@@ -62,8 +62,8 @@ a{color:var(--red)}
   </ul>
   <p>開発者自身はアクセス解析ツールを使っていません。</p>
 
-  <h3>3. 端末の中だけに保存される情報</h3>
-  <p>本アプリを使うと、次の情報があなたの端末の中に保存されます。本アプリの機能のためだけに使われ、開発者に送られることはありません。</p>
+  <h3>3. 端末の中に保存される情報</h3>
+  <p>本アプリを使うと、次の情報があなたの端末の中に保存されます。本アプリの機能のためだけに使われ、開発者に送られることはありません。「同期」（下の4）をオンにしない限り、端末の中だけに保存されます。</p>
   <ul>
     <li>解いた問題、正解・不正解、採点の点数などの学習記録</li>
     <li>復習フォルダと保存リストの内容</li>
@@ -73,7 +73,17 @@ a{color:var(--red)}
   <p>問題で手書きした文字は、その場で採点に使うだけです。漢字ドリルで書いた文字は、端末の中に残ります。どちらも外部には送りません。読み上げには端末に入っている音声機能を使います。「練習のお知らせ」は端末の中だけで作る通知で、どこにも情報を送りません。</p>
   <p>Androidの「バックアップ」がオンになっている場合、これらの情報は、Androidのしくみによってあなた自身のGoogleアカウントにバックアップされることがあります（開発者は見ることができません）。これらの情報は、設定の「学習記録と復習フォルダをすべて消す」か、本アプリを削除することで消せます。</p>
 
-  <h3>4. 広告について（無料版）</h3>
+  <h3>4. Googleドライブでの同期（オンにしたときだけ）</h3>
+  <p>設定の「Googleドライブで同期」をオンにすると、あなたのAndroid端末どうしで記録をそろえられます。はじめはオフで、オンにするときにGoogleの画面で許可をおうかがいします。</p>
+  <ul>
+    <li><b>保存するもの</b>：学習記録、復習フォルダ、保存リストの内容と、端末を区別するための番号。漢字ドリルで書いた文字と設定は含みません。</li>
+    <li><b>保存する場所</b>：あなた自身のGoogleドライブの中の、本アプリ専用の場所。本アプリは、ドライブにあるほかのファイルを見ることも変えることもできません。</li>
+    <li><b>使いみち</b>：あなたの端末どうしで記録をそろえるためだけに使います。広告には使いません。通信はあなたの端末とGoogleの間だけで行われ、開発者やほかの第三者には送られず、開発者は見ることができません。</li>
+    <li><b>やめるとき</b>：設定でオフにすると、同期が止まります。ドライブに保存された分は残ります。消すには、パソコンでGoogleドライブを開き、「設定」→「アプリの管理」で「Doudou」の「オプション」から、アプリの非表示データを削除してください。許可そのものは、Googleアカウントの「サードパーティ製のアプリとサービス」から取り消せます。</li>
+  </ul>
+  <p>Googleドライブに保存された情報には、<a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>も適用されます。本アプリがGoogleから受け取った情報の使い方は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>（限定的な使用の要件を含む）にしたがいます。</p>
+
+  <h3>5. 広告について（無料版）</h3>
   <p>無料版では、Googleの広告サービス「AdMob」を使って広告を表示します。広告を表示するために、Googleが次のような情報を集めて使うことがあります。</p>
   <ul>
     <li>広告ID（Androidの広告用の識別子）などの端末の識別子</li>
@@ -85,26 +95,26 @@ a{color:var(--red)}
   <p>ヨーロッパ（EEA）、イギリス、スイスなどでは、はじめに広告のための個人データの使い方について同意をおうかがいします。選んだ内容は、本アプリの設定の「広告のプライバシー設定」からいつでも変えられます。また、端末の「設定」→「プライバシー」→「広告」から、広告IDを削除したり、パーソナライズ広告をやめたりできます。</p>
   <p>プレミアム（有料）にすると、広告は表示されず、広告のための情報も使われません。</p>
 
-  <h3>5. アプリ内課金について</h3>
+  <h3>6. アプリ内課金について</h3>
   <p>プレミアム（月額・年額）の購入は、すべてGoogle Playを通じて行われます。お支払いの情報は開発者には届きません。開発者がGoogleから受け取るのは、購入の確認と、個人を特定できない売上の集計だけです。定期購入の確認や解約は、Google Playの「お支払いと定期購入」→「定期購入」から行えます。</p>
 
-  <h3>6. 第三者への提供</h3>
-  <p>開発者は、あなたの個人情報を第三者に提供しません。広告の表示のためにGoogleが集める情報については、上の「4. 広告について」をご覧ください。</p>
+  <h3>7. 第三者への提供</h3>
+  <p>開発者は、あなたの個人情報を第三者に提供しません。広告の表示のためにGoogleが集める情報については、上の「5. 広告について」をご覧ください。</p>
 
-  <h3>7. お子さまの利用</h3>
+  <h3>8. お子さまの利用</h3>
   <p>本アプリは、13歳未満のお子さまを主な対象としたものではありません。</p>
 
-  <h3>8. このポリシーの変更</h3>
+  <h3>9. このポリシーの変更</h3>
   <p>内容を変えるときは、このページで新しい内容と日付をお知らせします。</p>
 
-  <h3>9. お問い合わせ</h3>
+  <h3>10. お問い合わせ</h3>
   <p>本アプリやこのポリシーについてのご質問は、次のメールアドレスまでお願いします。<br><a href="mailto:kazhirohashi.apps@gmail.com">kazhirohashi.apps@gmail.com</a></p>
 </section>
 
 <section id="en" lang="en">
   <h2>English</h2>
-  <p class="meta">Effective date: December 30, 2026 (Android)</p>
-  <div class="summary"><strong>In short</strong>Your study records are stored only on your phone or tablet and are never sent to the developer. The free version shows ads, so the ad provider (Google) uses some information about your device. With Premium (paid), no ads are shown.</div>
+  <p class="meta">Effective date: December 30, 2026 (Android) / Updated: January 1, 2027</p>
+  <div class="summary"><strong>In short</strong>Your study records are stored on your phone or tablet and are never sent to the developer. Only if you turn on sync are they also saved in your own Google Drive, where the developer cannot see them. The free version shows ads, so the ad provider (Google) uses some information about your device. With Premium (paid), no ads are shown.</div>
 
   <h3>1. Who we are</h3>
   <p>The Android version of the app “Doudou” (the “App”) is provided by Kaz Hirohashi, an individual developer. For the iPad version, see the <a href="./privacy.html">iPad privacy policy</a>.</p>
@@ -118,8 +128,8 @@ a{color:var(--red)}
   </ul>
   <p>The developer does not use any analytics tools.</p>
 
-  <h3>3. Information stored only on your device</h3>
-  <p>When you use the App, the following is saved on your device. It is used only for the App’s features and is never sent to the developer.</p>
+  <h3>3. Information stored on your device</h3>
+  <p>When you use the App, the following is saved on your device. It is used only for the App’s features and is never sent to the developer. Unless you turn on sync (see 4 below), it stays only on your device.</p>
   <ul>
     <li>Study records such as answered questions, results and scores</li>
     <li>Your Review folder and Saved list</li>
@@ -129,7 +139,17 @@ a{color:var(--red)}
   <p>What you write to answer questions is used only to grade it on the spot. What you write in Character Drill is kept on your device. Neither is sent anywhere. Read-aloud uses the voices built into your device. Practice reminders are created on your device and send no information anywhere.</p>
   <p>If Android backup is turned on, Android may back up this information to your own Google account (the developer cannot see it). You can delete this information with “Erase All Records and Review Questions” in Settings, or by deleting the App.</p>
 
-  <h3>4. Advertising (free version)</h3>
+  <h3>4. Sync with Google Drive (only if you turn it on)</h3>
+  <p>If you turn on “Sync with Google Drive” in Settings, your records are kept the same on your Android devices. Sync is off by default, and Google asks for your permission when you turn it on.</p>
+  <ul>
+    <li><b>What is saved</b>: your study records, Review folder and Saved list, and a number that tells your devices apart. What you write in Character Drill and your settings are not included.</li>
+    <li><b>Where it is saved</b>: in a private area for this App inside your own Google Drive. The App cannot see or change any other files in your Drive.</li>
+    <li><b>How it is used</b>: only to keep your own devices in step. It is not used for ads. The data travels only between your device and Google. It is not sent to the developer or any other third party, and the developer cannot see it.</li>
+    <li><b>How to stop</b>: turn sync off in Settings. What is already saved in your Drive stays there. To delete it, open Google Drive on a computer, go to Settings → Manage apps, find “Doudou”, and use Options to delete hidden app data. You can withdraw the permission itself in your Google Account under third-party apps and services.</li>
+  </ul>
+  <p>Information saved in Google Drive is also covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The App’s use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h3>5. Advertising (free version)</h3>
   <p>The free version shows ads using Google’s advertising service, AdMob. To show ads, Google may collect and use information such as:</p>
   <ul>
     <li>Device identifiers such as the Android advertising ID</li>
@@ -141,19 +161,19 @@ a{color:var(--red)}
   <p>In the European Economic Area, the UK, Switzerland and similar regions, the App first asks for your consent to the use of personal data for ads. You can change your choice at any time with “Ad Privacy Settings” in the App’s Settings. You can also delete your advertising ID or opt out of personalized ads in your device’s Settings → Privacy → Ads.</p>
   <p>With Premium (paid), no ads are shown and no information is used for ads.</p>
 
-  <h3>5. In-app purchases</h3>
+  <h3>6. In-app purchases</h3>
   <p>Premium (monthly and yearly) is purchased through Google Play. Your payment details are never shared with the developer, who receives only purchase confirmations and aggregated sales reports from Google that do not identify you. You can view or cancel subscriptions in Google Play → Payments &amp; subscriptions → Subscriptions.</p>
 
-  <h3>6. Sharing with third parties</h3>
-  <p>The developer does not share your personal information with third parties. For information Google collects to show ads, see “4. Advertising” above.</p>
+  <h3>7. Sharing with third parties</h3>
+  <p>The developer does not share your personal information with third parties. For information Google collects to show ads, see “5. Advertising” above.</p>
 
-  <h3>7. Children</h3>
+  <h3>8. Children</h3>
   <p>The App is not primarily directed to children under 13.</p>
 
-  <h3>8. Changes to this policy</h3>
+  <h3>9. Changes to this policy</h3>
   <p>If this policy changes, the new version and its date will be posted on this page.</p>
 
-  <h3>9. Contact</h3>
+  <h3>10. Contact</h3>
   <p>For questions about the App or this policy, please email:<br><a href="mailto:kazhirohashi.apps@gmail.com">kazhirohashi.apps@gmail.com</a></p>
 </section>
 </div>
